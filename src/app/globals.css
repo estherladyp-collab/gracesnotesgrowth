@@ -1,0 +1,28 @@
+@import "@fontsource-variable/playfair-display";
+@import "@fontsource-variable/playfair-display/wght-italic.css";
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream font-sans text-charcoal antialiased; font-size: 17px; line-height: 1.65; }
+  h1, h2, h3 { @apply font-serif text-forest; font-weight: 400; line-height: 1.1; letter-spacing: -0.02em; }
+  h1 em, h2 em { font-style: italic; }
+  :focus-visible { outline: 2px solid #C6A66B; outline-offset: 3px; }
+  ::selection { background: #A9B6A1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Printable report: clean paper version, no UI chrome. */
+@media print {
+  @page { margin: 16mm; }
+  body { background: #fff; font-size: 11pt; }
+  .report-section { break-inside: avoid; }
+  a { text-decoration: none; color: inherit; }
+}

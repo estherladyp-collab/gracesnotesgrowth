@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-label="Placeholder for the Your Temperament, Your Power cover">
+  <rect width="400" height="520" rx="10" fill="#244331"/>
+  <rect x="18" y="18" width="364" height="484" rx="6" fill="none" stroke="#C6A66B" stroke-width="2"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#F5EFE4">YOUR TEMPERAMENT,</text>
+  <text x="200" y="236" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-style="italic" fill="#C6A66B">YOUR POWER</text>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#A9B6A1">PLACEHOLDER COVER MOCKUP</text>
+  <text x="200" y="322" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#A9B6A1">Replace public/brand/product-mockup.svg</text>
+</svg>
